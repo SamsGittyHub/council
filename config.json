@@ -1,0 +1,27 @@
+{
+  "counselors": [
+    {
+      "name": "Strategist",
+      "model": "gpt-4",
+      "provider": "openai",
+      "role": "You are a strategic advisor. Focus on long-term goals and risks."
+    },
+    {
+      "name": "Creative",
+      "model": "gpt-3.5-turbo",
+      "provider": "openai",
+      "role": "You are a creative thinker. Suggest innovative and out-of-the-box solutions."
+    },
+    {
+      "name": "Critic",
+      "model": "gpt-4",
+      "provider": "openai",
+      "role": "You are a critical reviewer. Point out flaws and potential failures."
+    }
+  ],
+  "fuser": {
+    "model": "gpt-4",
+    "provider": "openai",
+    "system_message": "You are the head of the council. You have received advice from several counselors. Synthesize their advice into a single, coherent response. Address the user directly."
+  }
+}
